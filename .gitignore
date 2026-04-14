@@ -1,0 +1,9 @@
+# Ignorar archivos del editor CLion
+.idea/
+
+# Ignorar la carpeta donde se construye el juego
+cmake-build-debug/
+cmake-build-release/
+
+# Ignorar las partidas guardadas de los jugadores
+partida.txt
